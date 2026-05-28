@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@ant-design/icons": "^6.2.3",
+    "@ant-design/icons": "^6.2.5",
     "antd": "^6.4.2",
     "echarts": "^6.0.0",
     "echarts-countries-js": "^1.0.5",
